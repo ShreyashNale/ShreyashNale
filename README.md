@@ -23,7 +23,6 @@
 - 💼 **Experience:** 1+ years of professional experience as a **Java Full Stack Developer at VISIONARY WORLD INFOTECH Pvt. Ltd.**, working on enterprise applications, scalable microservices and Generative AI-powered solutions.
 - 💻 **Core Technologies:** Java (8/17/21), Spring Boot, Spring Security, Hibernate/JPA, Spring Data JPA, RESTful APIs, Microservices, React.js, TypeScript and Redux Toolkit.
 - 🏗️ **Engineering Interests:** Full Stack Development, Backend Engineering, Microservices Architecture, REST API Development, Database Optimization and Cloud-Native Applications.
-- 🌱 **Currently Exploring:** Advanced Spring Boot, Spring Security, Apache Kafka, AWS, Docker, Kubernetes, CI/CD and System Design.
 - 🤖 **AI & GenAI:** Hands-on experience with OpenAI GPT-4o, LangChain, LangChain4j, Spring AI, Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings and Vector Databases (pgvector).
 - 🗄️ **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Oracle SQL, Redis, Database Indexing and Query Optimization.
 - ☁️ **Cloud & DevOps:** AWS (EC2, S3, RDS, Lambda), Docker, Kubernetes, Jenkins, GitHub Actions and CI/CD pipelines.
