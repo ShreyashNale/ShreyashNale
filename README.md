@@ -17,30 +17,36 @@
 
 ---
 
-## 👨‍💻 Professional Summary
+ ## 👨‍💻 Professional Summary
 
-- 🎓 **Education:** Bachelor of Engineering in Information Technology (2026), Savitribai Phule Pune University (SPPU).
-- 💼 **Experience:** 1+ years of experience as a Java Full Stack Developer at **JDIT Business Solutions Pvt. Ltd.**
-- 💻 **Engineering Interests:** Full Stack Development, Microservices Architecture, RESTful APIs, Database Optimization and Generative AI.
-- 🌱 **Currently Exploring:** Advanced Spring Boot, Spring Security, Microservices, AWS, Docker, CI/CD and RAG-based AI applications.
-- 🤖 **AI & GenAI:** Experience working with OpenAI APIs, LangChain, Prompt Engineering and Vector Databases.
-- 🤝 **Open For:** Java Full Stack Developer, Software Developer and Backend Engineer opportunities.
-
+- 🎓 **Education:** Bachelor of Engineering in Information Technology, Savitribai Phule Pune University (SPPU), Pune.
+- 💼 **Experience:** 1+ years of professional experience as a **Java Full Stack Developer at VISIONARY WORLD INFOTECH Pvt. Ltd.**, working on enterprise applications, scalable microservices and Generative AI-powered solutions.
+- 💻 **Core Technologies:** Java (8/17/21), Spring Boot, Spring Security, Hibernate/JPA, Spring Data JPA, RESTful APIs, Microservices, React.js, TypeScript and Redux Toolkit.
+- 🏗️ **Engineering Interests:** Full Stack Development, Backend Engineering, Microservices Architecture, REST API Development, Database Optimization and Cloud-Native Applications.
+- 🌱 **Currently Exploring:** Advanced Spring Boot, Spring Security, Apache Kafka, AWS, Docker, Kubernetes, CI/CD and System Design.
+- 🤖 **AI & GenAI:** Hands-on experience with OpenAI GPT-4o, LangChain, LangChain4j, Spring AI, Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings and Vector Databases (pgvector).
+- 🗄️ **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Oracle SQL, Redis, Database Indexing and Query Optimization.
+- ☁️ **Cloud & DevOps:** AWS (EC2, S3, RDS, Lambda), Docker, Kubernetes, Jenkins, GitHub Actions and CI/CD pipelines.
+- 🚀 **Key Projects:** FinSight AI – Intelligent Banking Assistant & Automated KYC/Loan Underwriting Platform; PayPulse Core – Real-Time FinTech Payment Gateway & Fraud Analytics Suite.
+- 🤝 **Open For:** Java Full Stack Developer, Java Backend Developer, Software Engineer and Generative AI Engineer opportunities.
 ---
 
 ## 💼 Work Experience
 
-#### 🔹 Java Full Stack Developer — **JDIT Business Solutions Pvt. Ltd.**
+ #### 🔹 Java Full Stack Developer — **VISIONARY WORLD INFOTECH Pvt. Ltd.**
 
-*September 2025 – Present*
+*September 2025 – Present | Pune, Maharashtra*
 
-- Engineered full-stack application modules using **Java, Spring Boot and React.js** for a live e-commerce platform.
-- Architected RESTful APIs for product catalog, shopping cart, order management and payment gateway integration.
-- Developed reusable React.js components for customer storefronts and admin dashboards.
-- Built Generative AI-powered product recommendations and chatbot functionality using **OpenAI API and LangChain**.
-- Optimized MySQL queries and database schemas to improve API response times and application performance.
-- Participated in Agile/Scrum development, code reviews, unit testing and integration testing using **JUnit and Mockito**.
-
+- Developed scalable, cloud-ready microservices using **Java 17, Spring Boot, Spring Security (OAuth2/JWT) and PostgreSQL** for Banking and FinTech applications.
+- Designed and implemented secure RESTful APIs and backend services to support enterprise business operations.
+- Built responsive, modular frontend applications using **React.js, TypeScript, Redux Toolkit and Tailwind CSS**.
+- Integrated Generative AI capabilities using **Spring AI, LangChain4j and OpenAI GPT-4o** to automate financial document processing, KYC verification and customer advisory.
+- Developed **RAG-based AI pipelines** using PostgreSQL pgvector for intelligent financial document retrieval and processing.
+- Implemented asynchronous event-driven communication using **Apache Kafka** and Redis caching to improve application performance.
+- Optimized database operations and caching strategies, reducing peak-load database reads by 45% and achieving API response times below 150ms.
+- Implemented automated CI/CD pipelines using **Docker and GitHub Actions**.
+- Performed unit and integration testing using **JUnit 5 and Mockito**, maintaining 85%+ unit test coverage.
+- Collaborated in an **Agile/Scrum environment**, participating in code reviews, debugging and application development.
 ---
 
 ## 🛠️ Technical Skills
@@ -124,15 +130,16 @@
 - Engineered AI-driven smart product recommendations using OpenAI API based on browsing and purchase history.
 - Containerized and deployed the application using Docker and AWS EC2 with Nginx reverse proxy and CI/CD pipeline.
 
-### 🤖 AI Support Assistant — GenAI Customer Support Bot
-
-**Technologies:** Python • LangChain • OpenAI API • FAISS • Spring Boot • React.js
-
-- Architected a Retrieval-Augmented Generation (RAG) chatbot to answer customer queries using product documentation and FAQs.
-- Engineered LangChain prompt templates and integrated the chatbot with Spring Boot through REST APIs.
-- Implemented vector-based semantic search to generate accurate and context-aware responses.
-
----
+### 🤖 Finance AI System — AI-Powered Personal Finance Recommendation Platform
+Technologies: Python • Flask • Node.js • Express.js • SQLite • Flask-SQLAlchemy • Scikit-learn • XGBoost • LightGBM • Google Gemini API • HTML • CSS • JavaScript • Bootstrap
+- Developed an AI-powered personal finance management platform to help users analyze income, expenses, savings and financial activities.
+- Implemented machine learning models using Scikit-learn, XGBoost and LightGBM to predict savings percentages and generate personalized expense-based recommendations.
+- Built backend services and API integrations using Node.js and Express.js to support application functionality and data exchange.
+- Integrated Google Gemini API to provide an AI-powered financial assistant for answering personal finance-related queries.
+- Developed an intelligent investment recommendation module to generate personalized investment suggestions based on financial information.
+- Created interactive financial dashboards displaying expense analysis, savings insights and financial data visualizations.
+- Implemented user authentication and session management to protect user accounts and financial information.
+- Integrated trained ML models using Joblib to support prediction and recommendation workflows.
 
 ## 🏆 Achievements & Milestones
 
